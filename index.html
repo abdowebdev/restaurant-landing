@@ -25,6 +25,13 @@
   img,svg{max-width:100%}
   .wrap{width:min(1160px,92vw);margin-inline:auto}
 
+  /* ---------- demo banner ---------- */
+  .demo-bar{background:#fbeccd;color:#6b5119;border-bottom:1px solid #ecd7a8;
+    text-align:center;font-size:.84rem;font-weight:700;padding:9px 14px;line-height:1.5}
+  .demo-bar b{display:inline-block;background:#8a6a22;color:#fff;border-radius:999px;
+    padding:2px 10px;font-size:.74rem;margin-inline-end:8px;vertical-align:middle}
+  .demo-bar .en{font-weight:600;opacity:.75}
+
   /* ---------- header ---------- */
   header{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);
     background:rgba(253,248,238,.86);border-bottom:1px solid rgba(13,59,43,.08)}
@@ -168,6 +175,9 @@
     .foot-grid{grid-template-columns:1fr 1fr}
   }
   @media (max-width:720px){
+    .demo-bar{font-size:.78rem;padding:8px 12px}
+    .demo-bar .en{display:none}
+    .demo-bar b{margin-inline-end:6px}
     .nav ul{display:none;position:absolute;top:76px;inset-inline:0;background:var(--cream);
       flex-direction:column;gap:0;padding:10px 6vw 18px;border-bottom:1px solid rgba(13,59,43,.1)}
     .nav ul.open{display:flex}
@@ -183,6 +193,12 @@
 </style>
 </head>
 <body>
+
+<div class="demo-bar" role="note">
+  <b>صفحة تجريبية</b>
+  نموذج عرض من أعمال عبدالرحمن — الاسم والعنوان والأسعار والمواعيد كلها أمثلة للتوضيح فقط.
+  <span class="en">(Demo page · sample content)</span>
+</div>
 
 <header>
   <div class="wrap nav">
@@ -220,11 +236,12 @@
           <a class="btn btn-primary" href="#menu">شوف المنيو</a>
           <a class="btn btn-ghost" href="#reserve">احجز طاولة</a>
         </div>
-        <div class="facts">
+        <div class="facts" aria-label="بيانات تجريبية">
           <div class="fact"><strong>١٢ – ١٢</strong><span>مفتوح كل يوم</span></div>
           <div class="fact"><strong>٣٠ دقيقة</strong><span>توصيل داخل مدينة نصر</span></div>
           <div class="fact"><strong>٢٠+</strong><span>طبق في المنيو</span></div>
         </div>
+        <p style="font-size:.78rem;color:var(--muted);margin:10px 0 0">أرقام ومواعيد تجريبية للعرض فقط.</p>
       </div>
       <div class="plate-wrap" aria-hidden="true">
         <div class="ring r1"></div>
@@ -351,7 +368,8 @@
       <div>
         <span style="color:var(--gold);font-weight:800;font-size:.85rem">الفروع والمواعيد</span>
         <h2>احجز طاولتك</h2>
-        <p>الفرع الرئيسي: ١٥ شارع مصطفى النحاس، مدينة نصر، القاهرة. بنستقبل حجوزات من ٢ لـ ١٢ فرد.</p>
+        <p>العنوان (تجريبي): شارع المثال، مدينة نصر، القاهرة — يُستبدل بعنوان النشاط الحقيقي. الحجز من ٢ لـ ١٢ فرد.</p>
+        <p style="font-size:.8rem;color:var(--gold);font-weight:800;margin:0 0 10px">مواعيد تجريبية</p>
         <ul class="hours">
           <li><span>السبت – الخميس</span><span>١٢ ظهرًا – ١٢ منتصف الليل</span></li>
           <li><span>الجمعة</span><span>١ ظهرًا – ١ صباحًا</span></li>
@@ -404,14 +422,14 @@
       <div>
         <h4>تواصل</h4>
         <ul>
-          <li>١٥ شارع مصطفى النحاس، مدينة نصر</li>
+          <li>عنوان تجريبي — مدينة نصر، القاهرة</li>
           <li><a href="#reserve">احجز طاولة</a></li>
         </ul>
       </div>
     </div>
     <div class="demo">
       <span>© ٢٠٢٦ مطعم النخلة</span>
-      <span>صفحة عرض من أعمال عبدالرحمن — الاسم والأسعار للتوضيح فقط.</span>
+      <span>صفحة تجريبية من أعمال عبدالرحمن — الاسم والعنوان والأسعار والمواعيد أمثلة فقط.</span>
     </div>
   </div>
 </footer>
