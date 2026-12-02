@@ -27,10 +27,10 @@
 
   /* ---------- demo banner ---------- */
   .demo-bar{background:#fbeccd;color:#6b5119;border-bottom:1px solid #ecd7a8;
-    text-align:center;font-size:.84rem;font-weight:700;padding:9px 14px;line-height:1.5}
+    text-align:center;font-size:.85rem;font-weight:700;padding:10px 14px;line-height:1.55;display:grid;gap:3px}
   .demo-bar b{display:inline-block;background:#8a6a22;color:#fff;border-radius:999px;
     padding:2px 10px;font-size:.74rem;margin-inline-end:8px;vertical-align:middle}
-  .demo-bar .en{font-weight:600;opacity:.75}
+  .demo-bar .en{display:block;font-size:.78rem;font-weight:600;opacity:.8;direction:ltr}
 
   /* ---------- header ---------- */
   header{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);
@@ -175,8 +175,8 @@
     .foot-grid{grid-template-columns:1fr 1fr}
   }
   @media (max-width:720px){
-    .demo-bar{font-size:.78rem;padding:8px 12px}
-    .demo-bar .en{display:none}
+    .demo-bar{font-size:.76rem;padding:9px 12px}
+    .demo-bar .en{font-size:.72rem}
     .demo-bar b{margin-inline-end:6px}
     .nav ul{display:none;position:absolute;top:76px;inset-inline:0;background:var(--cream);
       flex-direction:column;gap:0;padding:10px 6vw 18px;border-bottom:1px solid rgba(13,59,43,.1)}
@@ -195,9 +195,8 @@
 <body>
 
 <div class="demo-bar" role="note">
-  <b>صفحة تجريبية</b>
-  نموذج عرض من أعمال عبدالرحمن — الاسم والعنوان والأسعار والمواعيد كلها أمثلة للتوضيح فقط.
-  <span class="en">(Demo page · sample content)</span>
+  <span><b>صفحة تجريبية</b>نموذج من أعمال عبدالرحمن للبورتفوليو — مش نشاط حقيقي، والاسم والعنوان والأسعار والمواعيد كلها أمثلة.</span>
+  <span class="en">Demo page — a sample portfolio project, not a real business. All names, addresses, prices and hours are placeholders.</span>
 </div>
 
 <header>
@@ -218,7 +217,7 @@
       <li><a href="#about">عننا</a></li>
       <li><a href="#reserve">الفروع والمواعيد</a></li>
     </ul>
-    <a class="btn btn-primary" href="#reserve">احجز طاولة</a>
+    <a class="btn btn-primary" href="#reserve">نموذج الحجز</a>
     <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -234,7 +233,7 @@
         <p>كشري بطبقاته، ملوخية بتوم وكزبرة، ومحشي ملفوف على مهل. بنطبخ كل يوم الصبح بمكونات طازة، وبنسلّم لحد باب البيت.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#menu">شوف المنيو</a>
-          <a class="btn btn-ghost" href="#reserve">احجز طاولة</a>
+          <a class="btn btn-ghost" href="#reserve">نموذج الحجز</a>
         </div>
         <div class="facts" aria-label="بيانات تجريبية">
           <div class="fact"><strong>١٢ – ١٢</strong><span>مفتوح كل يوم</span></div>
@@ -367,8 +366,8 @@
     <div class="wrap reserve-card">
       <div>
         <span style="color:var(--gold);font-weight:800;font-size:.85rem">الفروع والمواعيد</span>
-        <h2>احجز طاولتك</h2>
-        <p>العنوان (تجريبي): شارع المثال، مدينة نصر، القاهرة — يُستبدل بعنوان النشاط الحقيقي. الحجز من ٢ لـ ١٢ فرد.</p>
+        <h2>احجز طاولتك <span style="font-size:.58em;color:var(--gold);font-weight:800">(نموذج تجريبي)</span></h2>
+        <p>العنوان: عنوان تجريبي للعرض فقط (مدينة نصر، القاهرة) — مش عنوان حقيقي. ونموذج الحجز من ٢ لـ ١٢ فرد.</p>
         <p style="font-size:.8rem;color:var(--gold);font-weight:800;margin:0 0 10px">مواعيد تجريبية</p>
         <ul class="hours">
           <li><span>السبت – الخميس</span><span>١٢ ظهرًا – ١٢ منتصف الليل</span></li>
@@ -423,7 +422,7 @@
         <h4>تواصل</h4>
         <ul>
           <li>عنوان تجريبي — مدينة نصر، القاهرة</li>
-          <li><a href="#reserve">احجز طاولة</a></li>
+          <li><a href="#reserve">نموذج الحجز</a></li>
         </ul>
       </div>
     </div>
